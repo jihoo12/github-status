@@ -3,24 +3,24 @@
   "name": "jihoo",
   "stars": 10,
   "forks": 0,
-  "commits": 7306,
+  "commits": 7400,
   "prs": 654,
   "issues": 27,
   "reviews": 4,
-  "followers": 12,
+  "followers": 14,
   "repos": 157,
-  "contributedTo": 48,
+  "contributedTo": 50,
   "rank": {
-    "level": "B+",
-    "percentile": 37.69910699139562,
-    "score": 62.30089300860438,
+    "level": "A-",
+    "percentile": 37.376806797469975,
+    "score": 62.623193202530025,
     "metrics": {
-      "commits": 0.9936806144659239,
+      "commits": 0.9940792321620687,
       "prs": 0.9998845144474212,
       "issues": 0.526971176637202,
       "reviews": 0.75,
       "stars": 0.16666666666666669,
-      "followers": 0.5454545454545454
+      "followers": 0.5833333333333334
     }
   },
   "achievements": [
@@ -34,7 +34,7 @@
     {
       "id": "commits",
       "name": "Committer",
-      "value": 7306,
+      "value": 7400,
       "tier": "Gold",
       "next": 10000
     },
@@ -62,7 +62,7 @@
     {
       "id": "followers",
       "name": "Crowd Magnet",
-      "value": 12,
+      "value": 14,
       "tier": "Bronze",
       "next": 50
     },
@@ -76,7 +76,7 @@
     {
       "id": "contributions",
       "name": "Collaborator",
-      "value": 48,
+      "value": 50,
       "tier": "Gold",
       "next": 100
     }
