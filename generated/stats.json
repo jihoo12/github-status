@@ -3,24 +3,24 @@
   "name": "jihoo",
   "stars": 13,
   "forks": 0,
-  "commits": 7492,
-  "prs": 661,
-  "issues": 27,
+  "commits": 7605,
+  "prs": 672,
+  "issues": 31,
   "reviews": 4,
-  "followers": 14,
+  "followers": 15,
   "repos": 158,
   "contributedTo": 50,
   "rank": {
     "level": "A-",
-    "percentile": 36.04769217046863,
-    "score": 63.95230782953137,
+    "percentile": 35.487656398788644,
+    "score": 64.51234360121136,
     "metrics": {
-      "commits": 0.9944450101148935,
-      "prs": 0.9998951946488723,
-      "issues": 0.526971176637202,
+      "commits": 0.9948635048429489,
+      "prs": 0.9999100177479681,
+      "issues": 0.5766273438187364,
       "reviews": 0.75,
       "stars": 0.20634920634920637,
-      "followers": 0.5833333333333334
+      "followers": 0.6
     }
   },
   "achievements": [
@@ -34,21 +34,21 @@
     {
       "id": "commits",
       "name": "Committer",
-      "value": 7492,
+      "value": 7605,
       "tier": "Gold",
       "next": 10000
     },
     {
       "id": "prs",
       "name": "Merge Maker",
-      "value": 661,
+      "value": 672,
       "tier": "Gold",
       "next": 1000
     },
     {
       "id": "issues",
       "name": "Issue Scout",
-      "value": 27,
+      "value": 31,
       "tier": "Bronze",
       "next": 50
     },
@@ -62,7 +62,7 @@
     {
       "id": "followers",
       "name": "Crowd Magnet",
-      "value": 14,
+      "value": 15,
       "tier": "Bronze",
       "next": 50
     },
