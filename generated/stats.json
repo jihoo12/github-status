@@ -2,22 +2,22 @@
   "login": "jihoo12",
   "name": "jihoo",
   "stars": 13,
-  "forks": 0,
-  "commits": 7605,
-  "prs": 672,
-  "issues": 31,
+  "forks": 1,
+  "commits": 7650,
+  "prs": 679,
+  "issues": 32,
   "reviews": 4,
   "followers": 15,
-  "repos": 158,
-  "contributedTo": 50,
+  "repos": 159,
+  "contributedTo": 51,
   "rank": {
     "level": "A-",
-    "percentile": 35.487656398788644,
-    "score": 64.51234360121136,
+    "percentile": 35.388343083249715,
+    "score": 64.61165691675029,
     "metrics": {
-      "commits": 0.9948635048429489,
-      "prs": 0.9999100177479681,
-      "issues": 0.5766273438187364,
+      "commits": 0.9950212475495341,
+      "prs": 0.9999183393826424,
+      "issues": 0.5882044913662134,
       "reviews": 0.75,
       "stars": 0.20634920634920637,
       "followers": 0.6
@@ -34,21 +34,21 @@
     {
       "id": "commits",
       "name": "Committer",
-      "value": 7605,
+      "value": 7650,
       "tier": "Gold",
       "next": 10000
     },
     {
       "id": "prs",
       "name": "Merge Maker",
-      "value": 672,
+      "value": 679,
       "tier": "Gold",
       "next": 1000
     },
     {
       "id": "issues",
       "name": "Issue Scout",
-      "value": 31,
+      "value": 32,
       "tier": "Bronze",
       "next": 50
     },
@@ -69,14 +69,14 @@
     {
       "id": "repos",
       "name": "Repo Builder",
-      "value": 158,
+      "value": 159,
       "tier": "Diamond",
       "next": null
     },
     {
       "id": "contributions",
       "name": "Collaborator",
-      "value": 50,
+      "value": 51,
       "tier": "Gold",
       "next": 100
     }
