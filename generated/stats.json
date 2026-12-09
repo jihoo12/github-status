@@ -3,7 +3,7 @@
   "name": "jihoo",
   "stars": 13,
   "forks": 1,
-  "commits": 7712,
+  "commits": 7722,
   "prs": 683,
   "issues": 33,
   "reviews": 4,
@@ -12,10 +12,10 @@
   "contributedTo": 51,
   "rank": {
     "level": "A-",
-    "percentile": 35.42979326374452,
-    "score": 64.57020673625547,
+    "percentile": 35.42924419515029,
+    "score": 64.57075580484971,
     "metrics": {
-      "commits": 0.9952306776848862,
+      "commits": 0.9952636218005401,
       "prs": 0.9999227443485126,
       "issues": 0.599465061205189,
       "reviews": 0.75,
@@ -34,7 +34,7 @@
     {
       "id": "commits",
       "name": "Committer",
-      "value": 7712,
+      "value": 7722,
       "tier": "Gold",
       "next": 10000
     },
