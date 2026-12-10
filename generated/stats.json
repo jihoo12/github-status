@@ -3,8 +3,8 @@
   "name": "jihoo",
   "stars": 13,
   "forks": 1,
-  "commits": 7722,
-  "prs": 683,
+  "commits": 7779,
+  "prs": 684,
   "issues": 33,
   "reviews": 4,
   "followers": 14,
@@ -12,11 +12,11 @@
   "contributedTo": 51,
   "rank": {
     "level": "A-",
-    "percentile": 35.42924419515029,
-    "score": 64.57075580484971,
+    "percentile": 35.426159556878254,
+    "score": 64.57384044312175,
     "metrics": {
-      "commits": 0.9952636218005401,
-      "prs": 0.9999227443485126,
+      "commits": 0.9954471046947869,
+      "prs": 0.9999238079498961,
       "issues": 0.599465061205189,
       "reviews": 0.75,
       "stars": 0.20634920634920637,
@@ -34,14 +34,14 @@
     {
       "id": "commits",
       "name": "Committer",
-      "value": 7722,
+      "value": 7779,
       "tier": "Gold",
       "next": 10000
     },
     {
       "id": "prs",
       "name": "Merge Maker",
-      "value": 683,
+      "value": 684,
       "tier": "Gold",
       "next": 1000
     },
