@@ -1,25 +1,25 @@
 {
   "login": "jihoo12",
   "name": "jihoo",
-  "stars": 13,
+  "stars": 14,
   "forks": 1,
-  "commits": 7848,
+  "commits": 7968,
   "prs": 684,
   "issues": 33,
   "reviews": 4,
   "followers": 14,
   "repos": 163,
-  "contributedTo": 50,
+  "contributedTo": 51,
   "rank": {
     "level": "A-",
-    "percentile": 35.422615776313194,
-    "score": 64.5773842236868,
+    "percentile": 35.00348253755984,
+    "score": 64.99651746244015,
     "metrics": {
-      "commits": 0.995659731528691,
+      "commits": 0.996006138552305,
       "prs": 0.9999238079498961,
       "issues": 0.599465061205189,
       "reviews": 0.75,
-      "stars": 0.20634920634920637,
+      "stars": 0.21875000000000003,
       "followers": 0.5833333333333334
     }
   },
@@ -27,14 +27,14 @@
     {
       "id": "stars",
       "name": "Star Collector",
-      "value": 13,
+      "value": 14,
       "tier": "Bronze",
       "next": 50
     },
     {
       "id": "commits",
       "name": "Committer",
-      "value": 7848,
+      "value": 7968,
       "tier": "Gold",
       "next": 10000
     },
@@ -76,7 +76,7 @@
     {
       "id": "contributions",
       "name": "Collaborator",
-      "value": 50,
+      "value": 51,
       "tier": "Gold",
       "next": 100
     }
