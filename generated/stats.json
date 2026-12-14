@@ -4,7 +4,7 @@
   "stars": 14,
   "forks": 1,
   "commits": 7968,
-  "prs": 684,
+  "prs": 687,
   "issues": 33,
   "reviews": 4,
   "followers": 14,
@@ -12,11 +12,11 @@
   "contributedTo": 51,
   "rank": {
     "level": "A-",
-    "percentile": 35.00348253755984,
-    "score": 64.99651746244015,
+    "percentile": 35.0034049438033,
+    "score": 64.9965950561967,
     "metrics": {
       "commits": 0.996006138552305,
-      "prs": 0.9999238079498961,
+      "prs": 0.9999269117001576,
       "issues": 0.599465061205189,
       "reviews": 0.75,
       "stars": 0.21875000000000003,
@@ -41,7 +41,7 @@
     {
       "id": "prs",
       "name": "Merge Maker",
-      "value": 684,
+      "value": 687,
       "tier": "Gold",
       "next": 1000
     },
