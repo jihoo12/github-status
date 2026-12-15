@@ -1,25 +1,25 @@
 {
   "login": "jihoo12",
   "name": "jihoo",
-  "stars": 14,
+  "stars": 16,
   "forks": 1,
-  "commits": 7968,
+  "commits": 8033,
   "prs": 687,
   "issues": 33,
   "reviews": 4,
   "followers": 14,
-  "repos": 163,
-  "contributedTo": 51,
+  "repos": 182,
+  "contributedTo": 31,
   "rank": {
     "level": "A-",
-    "percentile": 35.0034049438033,
-    "score": 64.9965950561967,
+    "percentile": 34.21133105803433,
+    "score": 65.78866894196567,
     "metrics": {
-      "commits": 0.996006138552305,
+      "commits": 0.9961820868499578,
       "prs": 0.9999269117001576,
       "issues": 0.599465061205189,
       "reviews": 0.75,
-      "stars": 0.21875000000000003,
+      "stars": 0.24242424242424243,
       "followers": 0.5833333333333334
     }
   },
@@ -27,14 +27,14 @@
     {
       "id": "stars",
       "name": "Star Collector",
-      "value": 14,
+      "value": 16,
       "tier": "Bronze",
       "next": 50
     },
     {
       "id": "commits",
       "name": "Committer",
-      "value": 7968,
+      "value": 8033,
       "tier": "Gold",
       "next": 10000
     },
@@ -69,14 +69,14 @@
     {
       "id": "repos",
       "name": "Repo Builder",
-      "value": 163,
+      "value": 182,
       "tier": "Diamond",
       "next": null
     },
     {
       "id": "contributions",
       "name": "Collaborator",
-      "value": 51,
+      "value": 31,
       "tier": "Gold",
       "next": 100
     }
