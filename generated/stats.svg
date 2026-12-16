@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="262" viewBox="0 0 495 262" role="img" aria-labelledby="t d">
 <title id="t">jihoo — GitHub Stats</title>
-<desc id="d">Stars: 16, Commits: 8033, Pull Requests: 687, Issues: 33, Reviews: 4, Followers: 14, Rank: A- (Top 35%)</desc>
+<desc id="d">Stars: 22, Commits: 8071, Pull Requests: 687, Issues: 33, Reviews: 4, Followers: 14, Rank: A- (Top 33%)</desc>
 <style>
 svg{--bg:#ffffff;--border:#d0d7de;--text:#1f2328;--muted:#59636e;--track:#e6eaef;--a1:#0969da;--a2:#8250df}@media(prefers-color-scheme:dark){svg{--bg:#0d1117;--border:#30363d;--text:#f0f6fc;--muted:#9198a1;--track:#262c36;--a1:#58a6ff;--a2:#bc8cff}}
 text{font-family:-apple-system,"Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif}
@@ -36,9 +36,9 @@ text{font-family:-apple-system,"Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-ser
 <g class="row" style="animation-delay:0ms">
 <g transform="translate(24 86) scale(0.625)" fill="none" stroke="var(--a1)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9 6.6 19.8l1.1-6.1L3.2 9.4l6.1-.8z"/></g>
 <text class="label" x="48" y="98">Stars</text>
-<text class="value" x="212" y="98" text-anchor="end">16</text>
+<text class="value" x="212" y="98" text-anchor="end">22</text>
 <line x1="226" y1="93.5" x2="306" y2="93.5" stroke="var(--track)" stroke-width="6" stroke-linecap="round"/>
-<line class="bar" x1="226" y1="93.5" x2="245.4" y2="93.5" stroke="url(#bar)" stroke-width="6" stroke-linecap="round" stroke-dasharray="19.4" style="--len:19.4;animation-delay:200ms"/>
+<line class="bar" x1="226" y1="93.5" x2="250.4" y2="93.5" stroke="url(#bar)" stroke-width="6" stroke-linecap="round" stroke-dasharray="24.4" style="--len:24.4;animation-delay:200ms"/>
 </g>
 <g class="row" style="animation-delay:90ms">
 <g transform="translate(24 111) scale(0.625)" fill="none" stroke="var(--a1)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"><circle cx="12" cy="12" r="4"/><path d="M2 12h6M16 12h6"/></g>
@@ -75,9 +75,9 @@ text{font-family:-apple-system,"Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-ser
 <line x1="226" y1="218.5" x2="306" y2="218.5" stroke="var(--track)" stroke-width="6" stroke-linecap="round"/>
 <line class="bar" x1="226" y1="218.5" x2="272.7" y2="218.5" stroke="url(#bar)" stroke-width="6" stroke-linecap="round" stroke-dasharray="46.7" style="--len:46.7;animation-delay:650ms"/>
 </g>
-<text class="foot" x="24" y="244">182 repos  ·  contributed to 31  ·  1 fork</text>
+<text class="foot" x="24" y="244">186 repos  ·  contributed to 26  ·  1 fork</text>
 <circle cx="400" cy="150" r="50" fill="none" stroke="var(--track)" stroke-width="9"/>
-<circle class="ring" cx="400" cy="150" r="50" fill="none" stroke="url(#acc)" stroke-width="9" stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="107.48" transform="rotate(-90 400 150)"/>
+<circle class="ring" cx="400" cy="150" r="50" fill="none" stroke="url(#acc)" stroke-width="9" stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="100.86" transform="rotate(-90 400 150)"/>
 <text class="level" x="400" y="156" text-anchor="middle">A-</text>
-<text class="top" x="400" y="176" text-anchor="middle">TOP 35%</text>
+<text class="top" x="400" y="176" text-anchor="middle">TOP 33%</text>
 </svg>
