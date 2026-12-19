@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="262" viewBox="0 0 495 262" role="img" aria-labelledby="t d">
 <title id="t">jihoo — GitHub Stats</title>
-<desc id="d">Stars: 22, Commits: 8094, Pull Requests: 687, Issues: 33, Reviews: 4, Followers: 14, Rank: A- (Top 33%)</desc>
+<desc id="d">Stars: 22, Commits: 8101, Pull Requests: 687, Issues: 33, Reviews: 4, Followers: 14, Rank: A- (Top 33%)</desc>
 <style>
 svg{--bg:#ffffff;--border:#d0d7de;--text:#1f2328;--muted:#59636e;--track:#e6eaef;--a1:#0969da;--a2:#8250df}@media(prefers-color-scheme:dark){svg{--bg:#0d1117;--border:#30363d;--text:#f0f6fc;--muted:#9198a1;--track:#262c36;--a1:#58a6ff;--a2:#bc8cff}}
 text{font-family:-apple-system,"Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif}
@@ -43,7 +43,7 @@ text{font-family:-apple-system,"Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-ser
 <g class="row" style="animation-delay:90ms">
 <g transform="translate(24 111) scale(0.625)" fill="none" stroke="var(--a1)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"><circle cx="12" cy="12" r="4"/><path d="M2 12h6M16 12h6"/></g>
 <text class="label" x="48" y="123">Commits</text>
-<text class="value" x="212" y="123" text-anchor="end">8k</text>
+<text class="value" x="212" y="123" text-anchor="end">8.1k</text>
 <line x1="226" y1="118.5" x2="306" y2="118.5" stroke="var(--track)" stroke-width="6" stroke-linecap="round"/>
 <line class="bar" x1="226" y1="118.5" x2="305.7" y2="118.5" stroke="url(#bar)" stroke-width="6" stroke-linecap="round" stroke-dasharray="79.7" style="--len:79.7;animation-delay:290ms"/>
 </g>
